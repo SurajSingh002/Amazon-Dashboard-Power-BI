@@ -111,9 +111,3 @@ Amazon-Sales-Dashboard/
 # 👨‍💻 Author
 
 ## Suraj Singh
-
-B.Tech Final Year Student  
-Aspiring Data Science & Machine Learning Engineer.
-
-GitHub Profile:  
-https://github.com/SurajSingh002
